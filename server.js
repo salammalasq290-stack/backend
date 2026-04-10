@@ -114,9 +114,9 @@ const photoPath = req.file ? req.file.path.replace(/\\/g, '/') : null;
         localisation,
         specialite,
         education,
-        competences,  // maps to competence
+        competences,  
         experience,
-        languages,    // maps to langues
+        languages,    
         ranking,
         status
       ]
